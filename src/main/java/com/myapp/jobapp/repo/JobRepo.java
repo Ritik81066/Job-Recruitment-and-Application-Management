@@ -1,0 +1,10 @@
+package com.myapp.jobapp.repo;
+
+import com.myapp.jobapp.model.JobPost;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface JobRepo extends JpaRepository<JobPost, Integer> {
+    // No code needed here. Spring Data JPA provides all the necessary methods.
+}
